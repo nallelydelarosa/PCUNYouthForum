@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta
     name="description"
-    content="PCUN Youth Forum 2026: Motivation and Mobilization, organized by the SPSSI United Nations NGO Team."
+    content="PCUN Youth Forum 2027: Motivation and Mobilization, organized by the SPSSI United Nations NGO Team."
   >
-  <title>PCUN Youth Forum 2026</title>
+  <title>PCUN Youth Forum 2027</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -500,6 +500,184 @@
       text-align: center;
     }
 
+    .submissions {
+      background: var(--surface);
+    }
+
+    .submission-intro {
+      max-width: 51rem;
+      margin-bottom: 2.5rem;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .submission-overview {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(17rem, 0.8fr);
+      gap: clamp(1.5rem, 4vw, 3rem);
+      margin-bottom: 2rem;
+    }
+
+    .submission-card,
+    .submission-facts {
+      padding: clamp(1.5rem, 3vw, 2.2rem);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .submission-card {
+      background: var(--sky);
+    }
+
+    .submission-card h3,
+    .submission-facts h3 {
+      margin-bottom: 0.7rem;
+    }
+
+    .submission-card p:last-child,
+    .submission-facts p:last-child {
+      margin-bottom: 0;
+    }
+
+    .submission-facts {
+      background: var(--cream);
+    }
+
+    .submission-facts dl {
+      display: grid;
+      gap: 1rem;
+      margin: 0;
+    }
+
+    .submission-facts div {
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .submission-facts div:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .submission-facts dt {
+      color: var(--blue);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .submission-facts dd {
+      margin: 0.2rem 0 0;
+      font-weight: 600;
+    }
+
+    .submission-themes {
+      margin-bottom: 2rem;
+      padding: clamp(1.5rem, 3vw, 2.2rem);
+      border-left: 4px solid var(--gold);
+      background: var(--cream);
+    }
+
+    .submission-themes h3 {
+      margin-bottom: 0.8rem;
+    }
+
+    .submission-themes ul,
+    .submission-details ul {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    .submission-themes li + li,
+    .submission-details li + li {
+      margin-top: 0.45rem;
+    }
+
+    .submission-details {
+      margin-bottom: 2rem;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+
+    .submission-details + .submission-details {
+      margin-top: 0.9rem;
+    }
+
+    .submission-details summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.2rem 1.4rem;
+      color: var(--navy-dark);
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .submission-details summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      color: var(--blue);
+      font-family: "DM Sans", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .submission-details[open] summary::after {
+      content: "−";
+    }
+
+    .submission-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .submission-detail-content {
+      padding: 0 1.4rem 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .submission-detail-content h4 {
+      margin: 1.35rem 0 0.55rem;
+      color: var(--navy);
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .submission-detail-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .submission-action {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem 1.4rem;
+      padding: clamp(1.5rem, 3vw, 2.2rem);
+      border-radius: var(--radius);
+      background: var(--navy-dark);
+      color: #ffffff;
+    }
+
+    .submission-action p {
+      flex: 1 1 24rem;
+      margin: 0;
+      color: #dce5f1;
+    }
+
+    .submission-action .button {
+      background: var(--gold);
+      color: var(--navy-dark);
+    }
+
+    .submission-action .button:hover {
+      background: var(--gold-soft);
+    }
+
     .updates {
       background: var(--navy-dark);
       color: #ffffff;
@@ -659,6 +837,7 @@
 
       .hero-grid,
       .about-grid,
+      .submission-overview,
       .updates-grid,
       .organizer-grid {
         grid-template-columns: 1fr;
@@ -739,7 +918,7 @@
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="PCUN Youth Forum home">
         <span class="brand-mark" aria-hidden="true">Ψ</span>
-        <span class="brand-text">PCUN Youth Forum 2026</span>
+        <span class="brand-text">PCUN Youth Forum 2027</span>
       </a>
 
       <button
@@ -756,6 +935,7 @@
         <a href="#about">About</a>
         <a href="#themes">Themes</a>
         <a href="#participation">Participation</a>
+        <a href="#submissions">Submissions</a>
         <a href="#organizers">Organizers</a>
         <a
           class="nav-cta"
@@ -774,7 +954,7 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">PCUN Youth Forum 2026</p>
+          <p class="eyebrow">PCUN Youth Forum 2027</p>
           <h1 id="hero-title">Motivation and Mobilization</h1>
           <p class="hero-subtitle">
             Psychology That Empowers Youth Leaders and Their Allies.
@@ -783,7 +963,7 @@
             Organized by the SPSSI United Nations NGO Team.
           </p>
           <p class="hero-summary">
-            The 2026 PCUN Youth Forum will bring together young leaders,
+            The 2027 PCUN Youth Forum will bring together young leaders,
             researchers, practitioners, and allies to explore how psychological
             insight can strengthen collective action, belonging, innovation,
             and sustained engagement.
@@ -793,8 +973,8 @@
             <div class="meta-row">
               <span class="meta-icon" aria-hidden="true">1</span>
               <div>
-                <strong>Date:</strong> To be announced<br>
-                <span>Planning window: late October to mid-November 2026</span>
+                <strong>Date:</strong> Friday, April 16, 2027<br>
+                <span>Early abstract submission window now open</span>
               </div>
             </div>
 
@@ -834,7 +1014,7 @@
             <div class="globe-wordmark">
               <strong>PCUN</strong>
               <strong>Youth Forum</strong>
-              <span>New York · 2026</span>
+              <span>New York · 2027</span>
             </div>
           </div>
         </div>
@@ -954,6 +1134,119 @@
       </div>
     </section>
 
+    <section class="submissions" id="submissions" aria-labelledby="submissions-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Call for Poster Abstracts</p>
+          <h2 id="submissions-title">Share your research at the PCUN Youth Forum.</h2>
+          <p class="submission-intro">
+            The early submission window is now open for high school, undergraduate, and graduate students. We welcome research, projects, and scholarly work connected to youth engagement, leadership, and well-being.
+          </p>
+        </div>
+
+        <div class="submission-overview">
+          <article class="submission-card">
+            <h3>What to submit</h3>
+            <p>
+              Submit a poster abstract of no more than 250 words, excluding the title and author information. Abstracts should describe the research question, background, methodology, findings or preliminary findings where available, and the work’s significance.
+            </p>
+            <p>
+              Research in progress is welcome when the abstract clearly explains the proposed methodology and objectives. All accepted posters must include completed data collection and final findings.
+            </p>
+          </article>
+
+          <aside class="submission-facts" aria-label="Submission dates and location">
+            <h3>At a glance</h3>
+            <dl>
+              <div>
+                <dt>Forum date</dt>
+                <dd>Friday, April 16, 2027</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>United Nations Headquarters, New York City</dd>
+              </div>
+              <div>
+                <dt>Cost</dt>
+                <dd>Free to attend and submit</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="submission-themes">
+          <h3>Suggested themes</h3>
+          <ul>
+            <li>Youth Mental Health and Well-Being — Sustaining Engagement Through Psychological Resilience</li>
+            <li>Youth Leadership and Collective Action — Mobilizing the Next Generation for Peace and Justice</li>
+            <li>Motivation to Action — From Psychological Insight to Collective Impact</li>
+            <li>Representation and Belonging — Transforming Narratives to Expand Opportunity</li>
+            <li>Youth Innovation and Research — Elevating Youth as Knowledge Producers</li>
+          </ul>
+          <p style="margin: 1rem 0 0;">Submissions outside these themes are also welcome.</p>
+        </div>
+
+        <details class="submission-details">
+          <summary>High school students: criteria and participation details</summary>
+          <div class="submission-detail-content">
+            <h4>Eligibility and required materials</h4>
+            <ul>
+              <li>Each high school may submit one abstract for consideration.</li>
+              <li>The abstract may represent an individual student, a group of students, or a school-based program.</li>
+              <li>Include a letter from the school principal confirming that the abstract is the school’s single designated submission.</li>
+            </ul>
+            <h4>Final poster deadline</h4>
+            <p>Accepted posters must be submitted three weeks before the event: February 15, 2027.</p>
+            <h4>Attendance</h4>
+            <p>High school participation opportunities will be limited because the event is held at United Nations Headquarters. Selected students will receive an invitation to attend and present, but attendance is not required for an accepted poster to be displayed.</p>
+            <h4>Costs</h4>
+            <p>Schools or programs are responsible for transportation, research project expenses, poster preparation, and printing. PCUN cannot provide funding or reimbursement.</p>
+          </div>
+        </details>
+
+        <details class="submission-details">
+          <summary>Undergraduate students: criteria and participation details</summary>
+          <div class="submission-detail-content">
+            <h4>Eligibility and required materials</h4>
+            <ul>
+              <li>Research must have been conducted by an undergraduate student.</li>
+              <li>A faculty member must be listed as a coauthor.</li>
+              <li>Include a statement from the faculty coauthor confirming support for the research and permission to present it at the PCUN Youth Forum.</li>
+              <li>Identify all contributing authors and their institutional affiliations.</li>
+            </ul>
+            <h4>Final poster deadline</h4>
+            <p>Accepted posters must be submitted by February 8, 2027.</p>
+            <h4>Participation and costs</h4>
+            <p>Accepted students will be invited to present their research. Participants are responsible for transportation, research project expenses, poster preparation, and printing; PCUN cannot provide funding or reimbursement.</p>
+          </div>
+        </details>
+
+        <details class="submission-details">
+          <summary>Graduate students: criteria and participation details</summary>
+          <div class="submission-detail-content">
+            <h4>Eligibility and required materials</h4>
+            <ul>
+              <li>Submissions are open to students currently enrolled in master’s or doctoral programs.</li>
+              <li>Research should be appropriate for an academic poster presentation.</li>
+              <li>Identify all contributing authors and their institutional affiliations.</li>
+            </ul>
+            <h4>Final poster deadline</h4>
+            <p>Accepted posters must be submitted by February 8, 2027.</p>
+            <h4>Participation and costs</h4>
+            <p>Accepted students will be invited to present their research. Participants are responsible for transportation, research project expenses, poster preparation, and printing; PCUN cannot provide funding or reimbursement.</p>
+          </div>
+        </details>
+
+        <div class="submission-action">
+          <p>Submit your poster abstract through the official form. Selected presenters will be able to confirm participation once event details are finalized; declining an invitation will not carry a penalty.</p>
+          <a class="button" href="https://forms.gle/kytfKqntu9GUazHJ9" target="_blank" rel="noopener">
+            Submit an Abstract
+            <span class="sr-only">, opens in a new tab</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="updates" id="updates" aria-labelledby="updates-title">
       <div class="container updates-grid">
         <div>
@@ -962,8 +1255,8 @@
           </p>
           <h2 id="updates-title">Be the first to receive event details</h2>
           <p>
-            The final date, registration process, agenda, speakers, and
-            participation details will be announced as planning continues.
+            Registration information, the agenda, speakers, and participation
+            details will be announced as they are confirmed.
           </p>
 
           <a
@@ -980,8 +1273,8 @@
 
         <aside class="status-card" aria-label="Current event status">
           <strong>Current status</strong>
-          <p>Date: To be announced</p>
-          <p>Venue: United Nations Headquarters proposed</p>
+          <p>Date: Friday, April 16, 2027</p>
+          <p>Venue: United Nations Headquarters, New York City</p>
           <p>Registration: Not yet open</p>
           <p>Mailing list: Open</p>
         </aside>
@@ -995,10 +1288,10 @@
     >
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">2026 Organizing Team</p>
+          <p class="eyebrow">2027 Organizing Team</p>
           <h2 id="organizers-title">Organized through international collaboration</h2>
           <p>
-            The 2026 PCUN Youth Forum is being organized by the SPSSI United
+            The 2027 PCUN Youth Forum is being organized by the SPSSI United
             Nations NGO Team in collaboration with the Psychology Coalition at
             the United Nations.
           </p>
@@ -1012,7 +1305,7 @@
               SPSSI’s Main Representative to the United Nations
             </p>
             <p>
-              Dr. Livert serves as a lead organizer for the 2026 PCUN Youth
+              Dr. Livert serves as a lead organizer for the 2027 PCUN Youth
               Forum and as the primary contact for further information.
             </p>
             <p>
@@ -1069,7 +1362,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>PCUN Youth Forum 2026</p>
+      <p>PCUN Youth Forum 2027</p>
       <p>Psychology that empowers youth leaders and their allies.</p>
     </div>
   </footer>
